@@ -16,41 +16,74 @@ parts/
 sdist/
 var/
 wheels/
-pip-wheel-metadata/
-share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-PIPFILE.lock
 
 # Virtual environments
 venv/
 ENV/
 env/
-.venv
+.venv/
 
 # IDE
-.vscode/
 .idea/
+.vscode/
 *.swp
 *.swo
 *~
-.DS_Store
-
-# PyAutokit specific
-.env
-data/
-logs/
-backups/
-*.log
-*.enc
+.project
+.pydevproject
+.settings/
 
 # Testing
-.pytest_cache/
-.coverage
-htmlcov/
 .tox/
 .nox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+.pypi/
+*.manifest
+*.spec
+
+# Logs
+logs/
+*.log
+
+# Local data
+data/
+backups/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Secrets
+.secrets.baseline
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Documentation
 docs/_build/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Type checking
+.pytype/
+.pyre/
